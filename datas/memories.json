@@ -1,5 +1,14 @@
 [
     {
+        "id": "34",
+        "title": "Ph.D. hooding and doctoral commencement ceremony ",
+        "description": "Celebrating my Ph.D. hooding and commencement at Augusta University (Fall 2026). Grateful to my advisor, committee, and family for their support throughout my doctoral journey.",
+        "image_url": "../assets/memories/phd-commencement-ceremony.jpeg",
+        "location": "Augusta, Georgia, USA",
+        "date": "Dec 7, 2026",
+        "detail_page": "memories_details.html?phd-commencement-ceremony"
+    },
+    {
         "id": "33",
         "title": "Presented our research paper at APDCM/IPDPS-2026",
         "description": "Presented our research paper entitled 'FastShard: Fast Transaction Scheduling in Blockchain Sharding' at APDCM/IPDPS-2026.",
